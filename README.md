@@ -2,7 +2,7 @@
 
 These tarballs let the Wubl experiment install the draft shell and its matching runtime and firewall before a registry release. The package versions still refer to the base release. Use the commit-pinned URLs and lockfile integrity hashes from the experiment.
 
-[Source at d2dbc544](https://github.com/dskvr/kehto-web/tree/d2dbc544135f7c2c52a7e70addf1ebc3f3577c1d) · Node 26.14.0 · pnpm 10.8.0
+[Source at c3d6b88b](https://github.com/dskvr/kehto-web/tree/c3d6b88bdc7a3f2b081e27a2b768660bd4f6e7d1) · Node 26.14.0 · pnpm 10.8.0
 
 To rebuild from that source in a clean checkout, install with `pnpm install --frozen-lockfile`, build the workspace with `pnpm build`, then run the following at its root.
 
